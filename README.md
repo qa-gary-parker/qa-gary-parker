@@ -20,8 +20,8 @@ Quality engineering for the AI era. I build open-source Playwright tooling and p
 Each experiment post links to a public repo with the code and the results. All of them are on the [experiments page](https://garyparker.dev/measured).
 
 <!-- BLOG-POST-LIST:START -->
+- [Running Only the Affected Playwright Tests on a Pull Request: 4 Bugs That Exited 0](https://garyparker.dev/blog/run-only-affected-playwright-tests-pull-request)
 - [Code Graph Test Selection: 99.6% of Faults Caught, 3.4% of Suite Time](https://garyparker.dev/blog/code-graph-test-impact-analysis)
 - [Writing a Custom Playwright Reporter: 8 Failures From 2 Failing Tests](https://garyparker.dev/blog/writing-a-custom-playwright-reporter)
 - [Playwright WebMCP: Calls Pass 50 of 50, First Read Misses Late Tools](https://garyparker.dev/blog/playwright-webmcp)
-- [Sharding Playwright in GitHub Actions With One Merged HTML Report](https://garyparker.dev/blog/playwright-sharding-merge-reports-github-actions)
 <!-- BLOG-POST-LIST:END -->
