@@ -1,6 +1,6 @@
 ### Gary Parker
 
-Quality engineering for the AI era. I build open-source Playwright tooling and publish measured experiments on what keeps test suites fast and trustworthy. 12+ years in QA, from games testing to test architecture. London, UK.
+Staff Quality Engineer: test infrastructure and AI in QE. I build open-source Playwright tooling and publish measured experiments on what keeps test suites fast and trustworthy. 12+ years in QA, from games testing to test architecture. London, UK.
 
 [garyparker.dev](https://garyparker.dev) · [Experiments](https://garyparker.dev/measured) · [Playbook](https://garyparker.dev/playbook) · [QA Ark newsletter](https://garyparker.dev/newsletter) · [Talks](https://garyparker.dev/events)
 
