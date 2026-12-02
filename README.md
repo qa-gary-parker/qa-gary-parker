@@ -20,8 +20,8 @@ Staff Quality Engineer: test infrastructure and AI in QE. I build open-source Pl
 Each experiment post links to a public repo with the code and the results. All of them are on the [experiments page](https://garyparker.dev/measured).
 
 <!-- BLOG-POST-LIST:START -->
+- [Reading a Mutation Report: 176 Mutants ufo&#39;s Tests Missed](https://garyparker.dev/blog/reading-a-mutation-report)
 - [100% Coverage, 18% Mutation Score: What Coverage Doesn&#39;t Check](https://garyparker.dev/blog/coverage-vs-mutation-score)
 - [Sharing Playwright Traces Safely: One Sign-in, 7 Copies of the Password](https://garyparker.dev/blog/sharing-playwright-traces-safely)
 - [Running Only the Affected Playwright Tests on a Pull Request: 4 Bugs That Exited 0](https://garyparker.dev/blog/run-only-affected-playwright-tests-pull-request)
-- [Code Graph Test Selection: 99.6% of Faults Caught, 3.4% of Suite Time](https://garyparker.dev/blog/code-graph-test-impact-analysis)
 <!-- BLOG-POST-LIST:END -->
