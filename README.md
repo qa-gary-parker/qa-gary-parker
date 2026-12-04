@@ -20,8 +20,8 @@ Staff Quality Engineer: test infrastructure and AI in QE. I build open-source Pl
 Each experiment post links to a public repo with the code and the results. All of them are on the [experiments page](https://garyparker.dev/measured).
 
 <!-- BLOG-POST-LIST:START -->
+- [Mutation Testing in CI Without the Bill: 4.5 to 6.8 Seconds, Not 70.5 to 107.4](https://garyparker.dev/blog/mutation-testing-in-ci-without-the-bill)
+- [Green Is Not Checked: Passing Runs That Tested Nothing](https://garyparker.dev/newsletter/005-green-is-not-checked)
 - [Killing Survivors Without Chasing the Score: 31 Tests, 62 Mutants](https://garyparker.dev/blog/killing-survivors-without-chasing-the-score)
 - [Reading a Mutation Report: 176 Mutants ufo&#39;s Tests Missed](https://garyparker.dev/blog/reading-a-mutation-report)
-- [100% Coverage, 18% Mutation Score: What Coverage Doesn&#39;t Check](https://garyparker.dev/blog/coverage-vs-mutation-score)
-- [Sharing Playwright Traces Safely: One Sign-in, 7 Copies of the Password](https://garyparker.dev/blog/sharing-playwright-traces-safely)
 <!-- BLOG-POST-LIST:END -->
