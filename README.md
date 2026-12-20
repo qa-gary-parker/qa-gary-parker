@@ -20,8 +20,8 @@ Staff Quality Engineer: test infrastructure and AI in QE. I build open-source Pl
 Each experiment post links to a public repo with the code and the results. All of them are on the [experiments page](https://garyparker.dev/measured).
 
 <!-- BLOG-POST-LIST:START -->
+- [Pact vs API E2E: Each Caught 8 of 10 Breaking Changes](https://garyparker.dev/blog/pact-vs-api-e2e-breaking-changes)
+- [Stryker on Vitest: 6 Mutants Took 71% of a One-Worker Mutation Phase](https://garyparker.dev/blog/stryker-vitest-mutation-run-time-by-phase)
 - [A Mutation Gate for AI-Written PRs: 15 of 15 Weak PRs Blocked, 0 by Coverage](https://garyparker.dev/blog/mutation-gate-for-ai-written-pull-requests)
 - [Playwright 1.61-1.65: Isolated Retries Cut Failed Tests From 30 to 0](https://garyparker.dev/blog/playwright-161-165-suite-health)
-- [Agents in the Loop: 2-5 Idle Tests With Survivors, 30-38 Without](https://garyparker.dev/blog/agents-in-the-loop-mutation-guided-test-writing)
-- [Mutation Testing in CI Without the Bill: 4.5 to 6.8 Seconds, Not 70.5 to 107.4](https://garyparker.dev/blog/mutation-testing-in-ci-without-the-bill)
 <!-- BLOG-POST-LIST:END -->
