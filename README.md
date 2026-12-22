@@ -21,7 +21,7 @@ Each experiment post links to a public repo with the code and the results. All o
 
 <!-- BLOG-POST-LIST:START -->
 - [Playwright MCP in Practice: 150 Agent Runs, Zero False Successes](https://garyparker.dev/blog/playwright-mcp-in-practice)
+- [Infection MSI vs Covered MSI: 88.19% or 82.98% on the Same PHP Suite](https://garyparker.dev/blog/infection-msi-vs-covered-msi-php)
 - [LLM-Written Mutants Found 4 Gaps Stryker Missed, and Missed 2 Stryker Found](https://garyparker.dev/blog/llm-written-mutants-vs-stryker-operators)
 - [Pact vs API E2E: Each Caught 8 of 10 Breaking Changes](https://garyparker.dev/blog/pact-vs-api-e2e-breaking-changes)
-- [Stryker on Vitest: 6 Mutants Took 71% of a One-Worker Mutation Phase](https://garyparker.dev/blog/stryker-vitest-mutation-run-time-by-phase)
 <!-- BLOG-POST-LIST:END -->
