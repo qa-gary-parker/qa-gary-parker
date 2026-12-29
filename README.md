@@ -20,8 +20,8 @@ Staff Quality Engineer: test infrastructure and AI in QE. I build open-source Pl
 Each experiment post links to a public repo with the code and the results. All of them are on the [experiments page](https://garyparker.dev/measured).
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Code Review Without the Bug: Claude Code 275 Findings, Codex 34](https://garyparker.dev/blog/ai-code-review-bots-seeded-bugs)
 - [Playwright MCP find vs Snapshot: 3.2x to 267x Fewer Tokens](https://garyparker.dev/blog/playwright-mcp-find-vs-full-snapshot)
 - [Playwright MCP in Practice: 150 Agent Runs, Zero False Successes](https://garyparker.dev/blog/playwright-mcp-in-practice)
 - [Infection MSI vs Covered MSI: 88.19% or 82.98% on the Same PHP Suite](https://garyparker.dev/blog/infection-msi-vs-covered-msi-php)
-- [LLM-Written Mutants Found 4 Gaps Stryker Missed, and Missed 2 Stryker Found](https://garyparker.dev/blog/llm-written-mutants-vs-stryker-operators)
 <!-- BLOG-POST-LIST:END -->
